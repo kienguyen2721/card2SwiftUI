@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "card-discussion-nibiru-the-primal-being-what-does-the-r-v0-amapl0dx1ouc1.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

@@ -1,0 +1,475 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		281BB8662EFBEF5E004B6FAB /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 281BB8602EFBEF5E004B6FAB /* Preview Assets.xcassets */; };
+		281BB8672EFBEF5E004B6FAB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 281BB8622EFBEF5E004B6FAB /* Assets.xcassets */; };
+		281BB8682EFBEF5E004B6FAB /* Card2CloneApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281BB8632EFBEF5E004B6FAB /* Card2CloneApp.swift */; };
+		281BB8692EFBEF5E004B6FAB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281BB8642EFBEF5E004B6FAB /* ContentView.swift */; };
+		281BB86C2EFBEF73004B6FAB /* NetWork.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281BB86B2EFBEF73004B6FAB /* NetWork.swift */; };
+		281BB86E2EFCDD1D004B6FAB /* DetectCardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281BB86D2EFCDD1D004B6FAB /* DetectCardViewModel.swift */; };
+		281BB8722EFCDD43004B6FAB /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281BB86F2EFCDD43004B6FAB /* Card.swift */; };
+		281BB8732EFCDD43004B6FAB /* Market.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281BB8702EFCDD43004B6FAB /* Market.swift */; };
+		281BB87A2EFCE0DD004B6FAB /* DNResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281BB8792EFCE0DD004B6FAB /* DNResponse.swift */; };
+		281BB87D2EFCE167004B6FAB /* ObjectMapper in Frameworks */ = {isa = PBXBuildFile; productRef = 281BB87C2EFCE167004B6FAB /* ObjectMapper */; };
+		281BB8802EFCE36D004B6FAB /* Moya in Frameworks */ = {isa = PBXBuildFile; productRef = 281BB87F2EFCE36D004B6FAB /* Moya */; };
+		281BB8842EFCEA97004B6FAB /* CardPayloadDecoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281BB8832EFCEA97004B6FAB /* CardPayloadDecoder.swift */; };
+		281BB8872EFD32EC004B6FAB /* CryptoSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 281BB8862EFD32EC004B6FAB /* CryptoSwift */; };
+		281BB8892EFD3484004B6FAB /* Configs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281BB8882EFD3484004B6FAB /* Configs.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		281BB84F2EFBEF57004B6FAB /* Card2Clone.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Card2Clone.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		281BB8602EFBEF5E004B6FAB /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		281BB8622EFBEF5E004B6FAB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		281BB8632EFBEF5E004B6FAB /* Card2CloneApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Card2CloneApp.swift; sourceTree = "<group>"; };
+		281BB8642EFBEF5E004B6FAB /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		281BB86B2EFBEF73004B6FAB /* NetWork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetWork.swift; sourceTree = "<group>"; };
+		281BB86D2EFCDD1D004B6FAB /* DetectCardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetectCardViewModel.swift; sourceTree = "<group>"; };
+		281BB86F2EFCDD43004B6FAB /* Card.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Card.swift; sourceTree = "<group>"; };
+		281BB8702EFCDD43004B6FAB /* Market.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Market.swift; sourceTree = "<group>"; };
+		281BB8792EFCE0DD004B6FAB /* DNResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DNResponse.swift; sourceTree = "<group>"; };
+		281BB8812EFCE503004B6FAB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		281BB8832EFCEA97004B6FAB /* CardPayloadDecoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardPayloadDecoder.swift; sourceTree = "<group>"; };
+		281BB8882EFD3484004B6FAB /* Configs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Configs.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		281BB84C2EFBEF57004B6FAB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				281BB8802EFCE36D004B6FAB /* Moya in Frameworks */,
+				281BB87D2EFCE167004B6FAB /* ObjectMapper in Frameworks */,
+				281BB8872EFD32EC004B6FAB /* CryptoSwift in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		281BB8462EFBEF57004B6FAB = {
+			isa = PBXGroup;
+			children = (
+				281BB8812EFCE503004B6FAB /* Info.plist */,
+				281BB8652EFBEF5E004B6FAB /* Card2Clone */,
+				281BB87E2EFCE36D004B6FAB /* Frameworks */,
+				281BB8502EFBEF57004B6FAB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		281BB8502EFBEF57004B6FAB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				281BB84F2EFBEF57004B6FAB /* Card2Clone.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		281BB8612EFBEF5E004B6FAB /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				281BB8602EFBEF5E004B6FAB /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		281BB8652EFBEF5E004B6FAB /* Card2Clone */ = {
+			isa = PBXGroup;
+			children = (
+				281BB8712EFCDD43004B6FAB /* Model */,
+				281BB86A2EFBEF62004B6FAB /* ViewModel */,
+				281BB8742EFCDE49004B6FAB /* NetworkPlatform */,
+				281BB8612EFBEF5E004B6FAB /* Preview Content */,
+				281BB8622EFBEF5E004B6FAB /* Assets.xcassets */,
+				281BB8632EFBEF5E004B6FAB /* Card2CloneApp.swift */,
+				281BB8642EFBEF5E004B6FAB /* ContentView.swift */,
+				281BB8882EFD3484004B6FAB /* Configs.swift */,
+			);
+			path = Card2Clone;
+			sourceTree = "<group>";
+		};
+		281BB86A2EFBEF62004B6FAB /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				281BB86D2EFCDD1D004B6FAB /* DetectCardViewModel.swift */,
+				281BB8832EFCEA97004B6FAB /* CardPayloadDecoder.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		281BB8712EFCDD43004B6FAB /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				281BB86F2EFCDD43004B6FAB /* Card.swift */,
+				281BB8702EFCDD43004B6FAB /* Market.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		281BB8742EFCDE49004B6FAB /* NetworkPlatform */ = {
+			isa = PBXGroup;
+			children = (
+				281BB8792EFCE0DD004B6FAB /* DNResponse.swift */,
+				281BB86B2EFBEF73004B6FAB /* NetWork.swift */,
+			);
+			path = NetworkPlatform;
+			sourceTree = "<group>";
+		};
+		281BB87E2EFCE36D004B6FAB /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		281BB84E2EFBEF57004B6FAB /* Card2Clone */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 281BB85D2EFBEF59004B6FAB /* Build configuration list for PBXNativeTarget "Card2Clone" */;
+			buildPhases = (
+				281BB84B2EFBEF57004B6FAB /* Sources */,
+				281BB84C2EFBEF57004B6FAB /* Frameworks */,
+				281BB84D2EFBEF57004B6FAB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Card2Clone;
+			packageProductDependencies = (
+				281BB87C2EFCE167004B6FAB /* ObjectMapper */,
+				281BB87F2EFCE36D004B6FAB /* Moya */,
+				281BB8862EFD32EC004B6FAB /* CryptoSwift */,
+			);
+			productName = Card2Clone;
+			productReference = 281BB84F2EFBEF57004B6FAB /* Card2Clone.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		281BB8472EFBEF57004B6FAB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1610;
+				LastUpgradeCheck = 1610;
+				TargetAttributes = {
+					281BB84E2EFBEF57004B6FAB = {
+						CreatedOnToolsVersion = 16.1;
+					};
+				};
+			};
+			buildConfigurationList = 281BB84A2EFBEF57004B6FAB /* Build configuration list for PBXProject "Card2Clone" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 281BB8462EFBEF57004B6FAB;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				281BB8762EFCE024004B6FAB /* XCRemoteSwiftPackageReference "Moya" */,
+				281BB87B2EFCE167004B6FAB /* XCRemoteSwiftPackageReference "ObjectMapper" */,
+				281BB8852EFD32EC004B6FAB /* XCRemoteSwiftPackageReference "CryptoSwift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 281BB8502EFBEF57004B6FAB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				281BB84E2EFBEF57004B6FAB /* Card2Clone */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		281BB84D2EFBEF57004B6FAB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				281BB8662EFBEF5E004B6FAB /* Preview Assets.xcassets in Resources */,
+				281BB8672EFBEF5E004B6FAB /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		281BB84B2EFBEF57004B6FAB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				281BB8722EFCDD43004B6FAB /* Card.swift in Sources */,
+				281BB8732EFCDD43004B6FAB /* Market.swift in Sources */,
+				281BB8842EFCEA97004B6FAB /* CardPayloadDecoder.swift in Sources */,
+				281BB86C2EFBEF73004B6FAB /* NetWork.swift in Sources */,
+				281BB8892EFD3484004B6FAB /* Configs.swift in Sources */,
+				281BB87A2EFCE0DD004B6FAB /* DNResponse.swift in Sources */,
+				281BB8682EFBEF5E004B6FAB /* Card2CloneApp.swift in Sources */,
+				281BB8692EFBEF5E004B6FAB /* ContentView.swift in Sources */,
+				281BB86E2EFCDD1D004B6FAB /* DetectCardViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		281BB85B2EFBEF59004B6FAB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		281BB85C2EFBEF59004B6FAB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		281BB85E2EFBEF59004B6FAB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Card2Clone/Preview Content\"";
+				DEVELOPMENT_TEAM = 2VDTLWT96R;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = bareFeet.kien.test.card;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		281BB85F2EFBEF59004B6FAB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Card2Clone/Preview Content\"";
+				DEVELOPMENT_TEAM = 2VDTLWT96R;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = bareFeet.kien.test.card;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		281BB84A2EFBEF57004B6FAB /* Build configuration list for PBXProject "Card2Clone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				281BB85B2EFBEF59004B6FAB /* Debug */,
+				281BB85C2EFBEF59004B6FAB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		281BB85D2EFBEF59004B6FAB /* Build configuration list for PBXNativeTarget "Card2Clone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				281BB85E2EFBEF59004B6FAB /* Debug */,
+				281BB85F2EFBEF59004B6FAB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		281BB8762EFCE024004B6FAB /* XCRemoteSwiftPackageReference "Moya" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Moya/Moya.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 15.0.3;
+			};
+		};
+		281BB87B2EFCE167004B6FAB /* XCRemoteSwiftPackageReference "ObjectMapper" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/tristanhimmelman/ObjectMapper.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.2.0;
+			};
+		};
+		281BB8852EFD32EC004B6FAB /* XCRemoteSwiftPackageReference "CryptoSwift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/krzyzanowskim/CryptoSwift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.9.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		281BB87C2EFCE167004B6FAB /* ObjectMapper */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 281BB87B2EFCE167004B6FAB /* XCRemoteSwiftPackageReference "ObjectMapper" */;
+			productName = ObjectMapper;
+		};
+		281BB87F2EFCE36D004B6FAB /* Moya */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 281BB8762EFCE024004B6FAB /* XCRemoteSwiftPackageReference "Moya" */;
+			productName = Moya;
+		};
+		281BB8862EFD32EC004B6FAB /* CryptoSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 281BB8852EFD32EC004B6FAB /* XCRemoteSwiftPackageReference "CryptoSwift" */;
+			productName = CryptoSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 281BB8472EFBEF57004B6FAB /* Project object */;
+}

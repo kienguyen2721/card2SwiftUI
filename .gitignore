@@ -1,0 +1,81 @@
+# ===============================
+# iOS / Swift / Xcode
+# ===============================
+
+# Xcode
+DerivedData/
+*.xcuserstate
+*.xcuserdata/
+*.xcscmblueprint
+
+# Build
+build/
+Build/
+
+# Logs
+*.log
+
+# ===============================
+# Swift Package Manager
+# ===============================
+
+.build/
+Packages/
+Package.resolved
+
+# Xcode SPM
+.swiftpm/
+.xcodebuild/
+
+# ===============================
+# CocoaPods (nếu có)
+# ===============================
+
+Pods/
+*.xcworkspace
+
+# ===============================
+# Carthage (nếu có)
+# ===============================
+
+Carthage/Build/
+
+# ===============================
+# Environment / Secrets
+# ===============================
+
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.cer
+
+# ===============================
+# macOS
+# ===============================
+
+.DS_Store
+
+# ===============================
+# Crash / Debug
+# ===============================
+
+*.dSYM
+*.dSYM.zip
+
+# ===============================
+# Fastlane
+# ===============================
+
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# ===============================
+# Temporary files
+# ===============================
+
+tmp/
+temp/
