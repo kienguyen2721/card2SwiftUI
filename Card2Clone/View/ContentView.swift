@@ -8,17 +8,14 @@ import UIKit
 
 struct ContentView: View {
     @StateObject private var vm = LoadingViewModel()
-
     @State private var detectTask: Task<Void, Never>?
     @State private var elapsed: Int = 0
     @State private var timer: Timer?
-
     private var sampleUIImage: UIImage? {
          UIImage(named: "nibiru")
     }
-
     var body: some View {
-        NavigationStack {
+//        NavigationStack {
             ZStack {
                 ScrollView {
                     VStack(alignment: .leading, spacing: 14) {
@@ -62,7 +59,7 @@ struct ContentView: View {
                 stopTimer()
                 detectTask?.cancel()
             }
-        }
+//        }
     }
 
     // MARK: - Actions
@@ -105,6 +102,8 @@ struct ContentView: View {
             elapsed += 1
         }
     }
+    
+
 
     private func stopTimer() {
         timer?.invalidate()
@@ -156,8 +155,8 @@ struct ContentView: View {
 
     private var loadingOverlay: some View {
         ZStack {
-            Color.black.opacity(0.55)
-                .ignoresSafeArea()
+//            Color.black.opacity(0.55)
+//                .ignoresSafeArea()
 
             VStack(spacing: 12) {
                 ProgressView()

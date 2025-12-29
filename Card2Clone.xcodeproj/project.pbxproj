@@ -21,6 +21,7 @@
 		281BB8842EFCEA97004B6FAB /* CardPayloadDecoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281BB8832EFCEA97004B6FAB /* CardPayloadDecoder.swift */; };
 		281BB8872EFD32EC004B6FAB /* CryptoSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 281BB8862EFD32EC004B6FAB /* CryptoSwift */; };
 		281BB8892EFD3484004B6FAB /* Configs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281BB8882EFD3484004B6FAB /* Configs.swift */; };
+		281BB88D2F025C43004B6FAB /* ResultMain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281BB88C2F025C43004B6FAB /* ResultMain.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -37,6 +38,7 @@
 		281BB8812EFCE503004B6FAB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		281BB8832EFCEA97004B6FAB /* CardPayloadDecoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardPayloadDecoder.swift; sourceTree = "<group>"; };
 		281BB8882EFD3484004B6FAB /* Configs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Configs.swift; sourceTree = "<group>"; };
+		281BB88C2F025C43004B6FAB /* ResultMain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultMain.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -88,7 +90,7 @@
 				281BB8612EFBEF5E004B6FAB /* Preview Content */,
 				281BB8622EFBEF5E004B6FAB /* Assets.xcassets */,
 				281BB8632EFBEF5E004B6FAB /* Card2CloneApp.swift */,
-				281BB8642EFBEF5E004B6FAB /* ContentView.swift */,
+				281BB88A2F025C29004B6FAB /* View */,
 				281BB8882EFD3484004B6FAB /* Configs.swift */,
 			);
 			path = Card2Clone;
@@ -126,6 +128,23 @@
 			children = (
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		281BB88A2F025C29004B6FAB /* View */ = {
+			isa = PBXGroup;
+			children = (
+				281BB88B2F025C34004B6FAB /* Result */,
+				281BB8642EFBEF5E004B6FAB /* ContentView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		281BB88B2F025C34004B6FAB /* Result */ = {
+			isa = PBXGroup;
+			children = (
+				281BB88C2F025C43004B6FAB /* ResultMain.swift */,
+			);
+			path = Result;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -214,6 +233,7 @@
 				281BB8842EFCEA97004B6FAB /* CardPayloadDecoder.swift in Sources */,
 				281BB86C2EFBEF73004B6FAB /* NetWork.swift in Sources */,
 				281BB8892EFD3484004B6FAB /* Configs.swift in Sources */,
+				281BB88D2F025C43004B6FAB /* ResultMain.swift in Sources */,
 				281BB87A2EFCE0DD004B6FAB /* DNResponse.swift in Sources */,
 				281BB8682EFBEF5E004B6FAB /* Card2CloneApp.swift in Sources */,
 				281BB8692EFBEF5E004B6FAB /* ContentView.swift in Sources */,
